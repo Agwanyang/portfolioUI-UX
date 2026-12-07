@@ -1,0 +1,17 @@
+import{ao as m,ap as g,an as l,a7 as y}from"./index-C-er6taA.js";function E({children:n,className:e="",delay:o=0,as:c="div",...a}){const i=m(),s=g[c]||g.div;return l.jsx(s,{className:`reveal ${e}`,...a,initial:i?!1:{opacity:0,y:22},whileInView:i?void 0:{opacity:1,y:0},viewport:{once:!0,amount:.14},transition:{duration:i?0:.62,delay:i?0:o},children:n})}const w={reflection:["#D8E7E1","#91B9A6","#263F38"],goals:["#EAE5FC","#AA99E7","#392970"],plan:["#F8E8D6","#E6AB72","#6F4932"],support:["#DDE9D8","#8FAF83","#365744"],stories:["#F3DFD5","#D9947B","#784D44"],give:["#E4E3F8","#9692D4","#39376D"],echelon:["#0C0C0C","#F46B27","#FFFFFF"],wireframe:["#D9D9E1","#8A8B9A","#FFFFFF"]};function u(n){return n.replace(/[<>&'"]/g,e=>({"<":"&lt;",">":"&gt;","&":"&amp;","'":"&apos;",'"':"&quot;"})[e])}function A(n,e,o){const[c,a,i]=w[e]||w.reflection,s=u(n.slice(0,30)),t=o==="phone",f=t?360:960,$=560,r=t?26:64,d=t?308:832,p=e==="wireframe"?"#22256B":c,x=e==="wireframe"?"#FFFFFF":i,h=e==="wireframe"?"#B8B9D2":i,F=`
+    <svg xmlns="http://www.w3.org/2000/svg" width="${f}" height="${$}" viewBox="0 0 ${f} ${$}">
+      <rect width="100%" height="100%" rx="${t?38:28}" fill="${p}"/>
+      <circle cx="${t?292:830}" cy="60" r="${t?45:76}" fill="${a}" opacity=".28"/>
+      <rect x="${r}" y="38" width="${t?46:54}" height="${t?46:54}" rx="16" fill="${a}"/>
+      <circle cx="${r+(t?23:27)}" cy="${t?61:65}" r="${t?10:12}" fill="#fff" opacity=".9"/>
+      <rect x="${t?218:748}" y="52" width="100" height="13" rx="6" fill="${x}" opacity=".13"/>
+      <text x="${r}" y="${t?150:190}" font-family="Arial,sans-serif" font-size="${t?26:42}" font-weight="700" fill="${x}">${s}</text>
+      <text x="${r}" y="${t?181:226}" font-family="Arial,sans-serif" font-size="${t?14:18}" fill="${h}" opacity=".72">A little clarity goes a long way.</text>
+      <rect x="${r}" y="${t?218:276}" width="${d}" height="${t?148:188}" rx="20" fill="#fff" opacity="${e==="wireframe"?".13":".84"}"/>
+      <rect x="${r+24}" y="${t?244:310}" width="${t?140:220}" height="12" rx="6" fill="${a}" opacity=".82"/>
+      <rect x="${r+24}" y="${t?272:342}" width="${t?238:490}" height="9" rx="4" fill="${h}" opacity=".15"/>
+      <rect x="${r+24}" y="${t?294:364}" width="${t?204:390}" height="9" rx="4" fill="${h}" opacity=".11"/>
+      <rect x="${r}" y="${t?396:492}" width="${t?d:240}" height="${t?70:48}" rx="16" fill="${a}"/>
+      <text x="${t?180:184}" y="${t?438:522}" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="${e==="wireframe"?"#fff":i}">Continue with confidence</text>
+      ${t?"":'<rect x="344" y="492" width="240" height="48" rx="16" fill="#fff" opacity=".8"/><rect x="624" y="492" width="240" height="48" rx="16" fill="#fff" opacity=".8"/>'}
+    </svg>`;return`data:image/svg+xml,${encodeURIComponent(F)}`}function v({label:n="A thoughtful digital experience",visualType:e="reflection",mockupType:o="laptop",alt:c,className:a="",eager:i=!1}){const s=y.useMemo(()=>A(n,e,o),[n,o,e]),t=o==="phone"?{width:360,height:560}:{width:960,height:560};return l.jsxs("div",{className:`project-visual visual-${o} ${a}`,children:[o==="phone"&&l.jsx("span",{className:"device-speaker","aria-hidden":"true"}),l.jsx("img",{src:s,alt:c||`${n} interface concept`,loading:i?"eager":"lazy",fetchpriority:i?"high":"auto",decoding:"async",width:t.width,height:t.height}),o==="laptop"&&l.jsx("span",{className:"laptop-base","aria-hidden":"true"})]})}export{v as P,E as R};
